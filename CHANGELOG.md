@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-15
+
 ### Added
 
 - First version of the Société de transport de Lévis integration: one device per bus stop (minutes before the next two scheduled departures), read from the public STLévis GTFS timetable.
@@ -24,4 +26,5 @@ the notes of the version's GitHub Release.
 
 - The demonstration devices, weather provider, scenes and widget of the template.
 
-[Unreleased]: https://github.com/gboulvin/gladys-societe-de-transport-de-levis/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-societe-de-transport-de-levis/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-societe-de-transport-de-levis/releases/tag/v1.1.0
