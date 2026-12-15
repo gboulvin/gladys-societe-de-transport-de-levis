@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b5a9c"/>
+      <stop offset="1" stop-color="#073a66"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="534" fill="url(#bg)"/>
+  <rect y="430" width="800" height="104" fill="#2f3b47"/>
+  <rect y="478" width="800" height="6" fill="#f2c230" opacity="0.8"/>
+  <!-- bus -->
+  <g transform="translate(200 175)">
+    <rect x="0" y="0" width="400" height="190" rx="26" fill="#f2c230"/>
+    <rect x="0" y="120" width="400" height="26" fill="#0b5a9c" opacity="0.85"/>
+    <rect x="24" y="26" width="72" height="62" rx="8" fill="#dff1fb"/>
+    <rect x="108" y="26" width="72" height="62" rx="8" fill="#dff1fb"/>
+    <rect x="192" y="26" width="72" height="62" rx="8" fill="#dff1fb"/>
+    <rect x="276" y="26" width="100" height="100" rx="8" fill="#dff1fb"/>
+    <circle cx="90" cy="190" r="34" fill="#1d252d"/><circle cx="90" cy="190" r="15" fill="#aab4bd"/>
+    <circle cx="310" cy="190" r="34" fill="#1d252d"/><circle cx="310" cy="190" r="15" fill="#aab4bd"/>
+  </g>
+  <!-- clock -->
+  <g transform="translate(690 270)">
+    <circle r="44" fill="#ffffff"/>
+    <circle r="44" fill="none" stroke="#f2c230" stroke-width="8"/>
+    <path d="M0 -30 V0 L22 14" fill="none" stroke="#073a66" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="400" y="92" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="42" fill="#ffffff">Société de transport</text>
+  <text x="400" y="142" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="42" fill="#f2c230">de Lévis</text>
+  <text x="400" y="515" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#dff1fb">Gladys Assistant</text>
+</svg>

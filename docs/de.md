@@ -1,6 +1,6 @@
 # Société de transport de Lévis
 
-Société de transport de Lévis-Integration für Gladys Assistant.
+Nächste Busabfahrten des Verkehrsnetzes von Lévis (STLévis) aus dem öffentlichen Fahrplan.
 
 ## Installation
 
@@ -10,12 +10,27 @@ Société de transport de Lévis-Integration für Gladys Assistant.
 
 ## Konfiguration
 
-Öffnen Sie den Reiter **Konfiguration** der Integration und füllen Sie die angeforderten Felder aus. Jedes Feld wird direkt auf dem Bildschirm erklärt. Speichern Sie: Die Integration verbindet sich und zeigt ihren Status an.
+Öffnen Sie den Tab **Konfiguration** und füllen Sie aus:
+
+- **Haltestellennummer**: die Nummer auf dem Haltestellenschild, mehrere durch Kommas getrennt (höchstens 10);
+- **Linien beibehalten** (optional): nur diese Liniennummern werden angezeigt;
+- **Warnzeit**: Der Auslöser _Bus nähert sich_ wird ausgelöst, wenn ein Bus innerhalb dieser Minuten kommt;
+- **Aktualisierungsintervall**: wie oft die Abfahrten neu berechnet werden (mindestens eine Minute).
+
+Die Schaltfläche **Fahrplan testen** lädt den Fahrplan herunter und prüft, ob jede Haltestelle existiert. Weder Konto noch API-Schlüssel nötig; die Integration nutzt die Cloud (den öffentlichen STLévis-Fahrplan) und ist für das Netz von Lévis in Kanada gedacht.
 
 ## Verwendung
 
-Die von der Integration gefundenen Geräte erscheinen in Gladys. Sie können sie zu Ihren Dashboards hinzufügen und in Ihren Szenen verwenden.
+Jede Haltestelle wird zu einem Gerät mit zwei Sensoren: Minuten bis zur **nächsten** und zur **folgenden** Abfahrt. Fügen Sie sie Ihren Dashboards und Szenen hinzu.
+
+**Einschränkungen:** STLévis veröffentlicht nur den planmäßigen Fahrplan, keine Echtzeitpositionen. Die Zeiten sind also planmäßig, Verspätungen werden nicht angezeigt. Ist in den nächsten 24 Stunden kein Bus geplant, behalten die Sensoren ihren letzten Wert.
+
+## Szenen und Dashboards
+
+- **Auslöser _Bus nähert sich_**: wird einmal pro Bus ausgelöst, wenn er innerhalb der Warnzeit kommt. Optionale Filter: Haltestellennummer und Linie. Variablen: `stop_code`, `stop_name`, `route`, `headsign`, `minutes`, `departure_time`.
+- **Aktion _Nächsten Bus finden_**: sucht den nächsten planmäßigen Bus einer Haltestelle (standardmäßig die erste konfigurierte), optional auf einer Linie. Ausgaben: `found`, `route`, `headsign`, `minutes`, `departure_time`.
+- **Widget _Nächste Busse_**: die nächsten fünf Abfahrten einer Haltestelle mit einer Schaltfläche zum Neuladen des Fahrplans. Die Einstellung _Haltestellennummer_ ist optional.
 
 ## Hilfe
 
-Eine Frage oder ein Problem? Fragen Sie im [Forum der Gladys-Community](https://community.gladysassistant.com) oder eröffnen Sie ein Issue im [GitHub-Repository](https://github.com/gboulvin/gladys-societe-de-transport-de-levis/issues).
+Eine Frage oder ein Problem? Fragen Sie im [Gladys-Community-Forum](https://community.gladysassistant.com) oder eröffnen Sie ein Issue im [GitHub-Repository](https://github.com/gboulvin/gladys-societe-de-transport-de-levis/issues).

@@ -1,8 +1,6 @@
 # Société de transport de Lévis
 
-Réseau de Lévis
-
-_Intégration Société de transport de Lévis pour Gladys Assistant._
+Next bus departures of the Lévis transit network (STLévis), read from its public GTFS timetable (scheduled times, no real-time data).
 
 An external integration for [Gladys Assistant](https://gladysassistant.com), built with the official SDK [`@gladysassistant/integration-sdk`](https://github.com/GladysAssistant/integration-sdk-js) (`^0.16.1`), from the [official JavaScript template](https://github.com/GladysAssistant/integration-template-js).
 
