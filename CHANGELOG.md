@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-26
+
 ### Security
 
 - Runtime dependency `ws` updated to 8.23.4 (GHSA-37g9-w4hg-h9qr: memory exhaustion through unbounded automatic pong replies).
@@ -40,6 +42,7 @@ the notes of the version's GitHub Release.
 
 - The demonstration devices, weather provider, scenes and widget of the template.
 
-[Unreleased]: https://github.com/gboulvin/gladys-societe-de-transport-de-levis/compare/v1.1.1...HEAD
+[Unreleased]: https://github.com/gboulvin/gladys-societe-de-transport-de-levis/compare/v1.1.2...HEAD
+[1.1.2]: https://github.com/gboulvin/gladys-societe-de-transport-de-levis/compare/v1.1.1...v1.1.2
 [1.1.1]: https://github.com/gboulvin/gladys-societe-de-transport-de-levis/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/gboulvin/gladys-societe-de-transport-de-levis/releases/tag/v1.1.0
