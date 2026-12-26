@@ -207,21 +207,23 @@ export function buildStopData(files, stopCode) {
 
 const WEEKDAYS = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
 
+// Built once: each Intl.DateTimeFormat holds native ICU memory the garbage
+// collector does not see, so one per call would grow the container's memory.
+const CLOCK_FORMAT = new Intl.DateTimeFormat('en-CA', {
+  timeZone: TIMEZONE,
+  hourCycle: 'h23',
+  year: 'numeric',
+  month: 'numeric',
+  day: 'numeric',
+  hour: 'numeric',
+  minute: 'numeric',
+  second: 'numeric',
+});
+
 // Local wall clock (y, m, d, seconds since midnight) in the network's timezone.
 function localClock(now) {
   const parts = Object.fromEntries(
-    new Intl.DateTimeFormat('en-CA', {
-      timeZone: TIMEZONE,
-      hourCycle: 'h23',
-      year: 'numeric',
-      month: 'numeric',
-      day: 'numeric',
-      hour: 'numeric',
-      minute: 'numeric',
-      second: 'numeric',
-    })
-      .formatToParts(now)
-      .map((p) => [p.type, Number(p.value)]),
+    CLOCK_FORMAT.formatToParts(now).map((p) => [p.type, Number(p.value)]),
   );
   return {
     y: parts.year,
